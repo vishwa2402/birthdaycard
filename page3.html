@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>edit</title>
+
+    <style>
+        video{
+              max-width: 80%;
+              border-radius: 10px;
+             
+        }
+
+        .container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+           position: relative;
+           overflow: hidden;
+
+        }
+
+        .back-btn {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    padding: 5px 10px;
+    background: #ffb3b3;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 0 10px #ff6a6a;
+    transition: 0.2s; }
+
+
+    .back-btn:hover {
+    transform: scale(1.1);
+}
+
+.bg-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+    </style>
+    </head>
+
+
+    <body>
+
+    <audio autoplay loop style="display: block;">
+            <source src="no one noticed audio.mp3">
+        </audio>
+
+
+        <div class="container">
+           <img src="bg-img-5.jpg" class="bg-img">
+            <video src="page 3 video.mp4" controls muted autoplay loop>
+
+            </video>
+        </div>
+     <a href="page2.html" target="_parent">
+        <button style="text-align:right; border-radius:7px;" class="back-btn">back</button>
+
+     </a>
+    </body>
+</html>

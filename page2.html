@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Photo Heart</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items:center;
+        padding-top:0 20;
+        background: #1e1e1e;
+        font-family: "poppins", sans-serif;
+    }
+
+    .heart {
+        display: grid;
+        grid-template-columns: repeat(7, 100px);
+        grid-auto-rows: 100px;
+        gap: 6px;
+        margin-top: 20px;
+    }
+
+    .cell {
+        width: 100px;
+        height: 100px;
+        background: transparent;
+      
+}
+    
+
+    .photo {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 6px;
+        box-shadow: 0 0 8px #000;
+    }
+    .title {
+    
+    font-size: 48px;
+    color: #ffd8d8;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    animation: popIn 0.8s ease-out infinite;
+    text-shadow: 0 0 12px #ff6a6a;
+    opacity: 0;
+    z-index: 10;
+}
+@keyframes popIn {
+    0% { transform: scale(0.6);opacity:0;}
+      70% { transform: scale(1.1);opacity:1;}
+        100% { transform: scale(1);opacity:1;}
+}
+.back-btn {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    padding: 5px 10px;
+    background: #ffb3b3;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 0 10px #ff6a6a;
+    transition: 0.2s;
+}
+
+.back-btn:hover {
+    transform: scale(1.1);
+}
+
+.next-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 5px 10px;
+    background: #ffb3b3;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 0 10px #ff6a6a;
+    transition: 0.2s;
+}
+
+</style>
+</head>
+
+<body>
+    <h1 class="title">Glimpse of Us</h1>
+
+<div class="heart">
+
+    <!-- Row 1 -->
+    <div class="cell"></div>
+    <div class="cell"><img src="2.img.1.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.2.jpg" class="photo"></div>
+    <div class="cell"></div>
+    <div class="cell"><img src="2.img.3.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.4.jpg" class="photo"></div>
+    <div class="cell"></div>
+
+    <!-- Row 2 -->
+    <div class="cell"><img src="2.img.5.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.6.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.7.jpg" class="photo"></div>
+    <div class="cell"></div>
+    <div class="cell"><img src="2.img.8.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.9.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.10.jpg" class="photo"></div>
+
+    <!-- Row 3 -->
+    <div class="cell"><img src="2.img.11.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.12.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.13.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.14.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.15.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.16.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.17.jpg" class="photo"></div>
+
+    <!-- Row 4 -->
+    <div class="cell"><img src="2.img.18.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.19.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.20.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.21.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.22.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.23.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.24.jpg" class="photo"></div>
+
+    <!-- Row 5 -->
+    <div class="cell"></div>
+    <div class="cell"><img src="2.img.25.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.26.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.27.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.28.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.29.jpg" class="photo"></div>
+    <div class="cell"></div>
+
+    <!-- Row 6 -->
+    <div class="cell"></div>
+    <div class="cell"></div>
+    <div class="cell"><img src="2.img.30.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.31.jpg" class="photo"></div>
+    <div class="cell"><img src="2.img.32.jpg" class="photo"></div>
+    <div class="cell"></div>
+    <div class="cell"></div>
+
+    <!--row 7-->
+    <div class="cell"></div>
+    <div class="cell"></div>
+    <div class="cell"></div>
+    <div class="cell"><img src="2.img.33.jpg" class="photo"></div>
+    <div class="cell"></div>
+
+</div>
+
+
+
+       <br> <a href="bday.html" target="_parent">
+        <button style="text-align:right; border-radius:7px;" class="back-btn"
+        onclick="history.back()">back</button></a>
+
+        <a href="page3.html">
+            <button style="text-align:right; border-radius: 7px;" class="next-btn">
+             next</button>
+            
+        </a>
+       
+    </body>
+</html>
